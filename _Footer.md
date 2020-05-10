@@ -1,0 +1,1 @@
+[3. 앱 페이지 별 세부 기획서]https://github.com/YuhanSujeong/GameRecommendApp/wiki/3.-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%84-%EC%84%B8%EB%B6%80-%EA%B8%B0%ED%9A%8D%EC%84%9C
